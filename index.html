@@ -70,55 +70,44 @@
   .tab-content { display: none; }
   .tab-content.active { display: block; }
 
-  /* STATUS BAR */
-  .status-bar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 12px 20px 0;
-    font-size: 12px;
-    font-weight: 500;
-    color: var(--bouquet-dark);
-    background: var(--bouquet);
-    flex-shrink: 0;
-  }
-
   /* HOME HEADER */
   .home-header {
     background: var(--bouquet);
-    padding: 6px 20px 24px;
+    padding: 20px 20px 22px;
     flex-shrink: 0;
   }
 
   .home-greeting {
     font-family: 'DM Sans', sans-serif;
-    font-size: 28px;
+    font-size: 27px;
     font-weight: 500;
     color: var(--bouquet-dark);
     line-height: 1.2;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
   }
 
   .home-date {
-    font-size: 13px;
+    font-size: 15px;
     color: var(--bouquet-dark);
-    opacity: 0.75;
-    margin-bottom: 3px;
+    opacity: 0.8;
+    margin-bottom: 4px;
+    line-height: 1.5;
   }
 
   .home-weather {
-    font-size: 12px;
+    font-size: 13px;
     color: var(--bouquet-dark);
     opacity: 0.6;
     display: flex;
     align-items: center;
     gap: 5px;
+    margin-top: 2px;
   }
 
   /* SECTION LABELS */
   .section-label {
     padding: 16px 20px 7px;
-    font-size: 10px;
+    font-size: 12px;
     text-transform: uppercase;
     letter-spacing: 0.12em;
     color: var(--bouquet-dark);
@@ -135,7 +124,7 @@
   }
 
   .card-label {
-    font-size: 10px;
+    font-size: 12px;
     text-transform: uppercase;
     letter-spacing: 0.1em;
     color: var(--bouquet-dark);
@@ -144,15 +133,15 @@
   }
 
   .card-body {
-    font-size: 14px;
+    font-size: 17px;
     color: var(--ink);
     line-height: 1.7;
   }
 
-  .card-body em { font-family: 'Forum', serif; font-size: 17px; font-weight: 400; font-style: normal; color: var(--ink-mid); line-height: 1.78; }
+  .card-body em { font-family: 'Forum', serif; font-size: 20px; font-weight: 400; font-style: normal; color: var(--ink-mid); line-height: 1.78; }
 
   .card-placeholder {
-    font-size: 13px;
+    font-size: 16px;
     color: var(--ink-light);
     font-style: italic;
     margin-top: 7px;
@@ -162,7 +151,7 @@
   /* VERSE CARD */
   .verse-text {
     font-family: 'Forum', serif;
-    font-size: 17px;
+    font-size: 20px;
     font-weight: 500;
     line-height: 1.72;
     color: var(--ink);
@@ -175,8 +164,8 @@
     align-items: baseline;
   }
 
-  .verse-ref { font-size: 12px; color: var(--bouquet-dark); font-weight: 500; }
-  .verse-tradition { font-size: 11px; color: var(--ink-light); }
+  .verse-ref { font-size: 14px; color: var(--bouquet-dark); font-weight: 500; }
+  .verse-tradition { font-size: 13px; color: var(--ink-light); }
 
   /* PRAYER CHECK */
   .prayer-card {
@@ -214,8 +203,8 @@
     display: block;
   }
 
-  .prayer-label { font-size: 13px; color: var(--ink); flex: 1; }
-  .prayer-done-text { display: none; font-size: 12px; color: var(--bouquet-dark); margin-left: auto; }
+  .prayer-label { font-size: 16px; color: var(--ink); flex: 1; }
+  .prayer-done-text { display: none; font-size: 14px; color: var(--bouquet-dark); margin-left: auto; }
   .prayer-done-text.show { display: block; }
 
   /* DAILY PRAYER CARD */
@@ -239,17 +228,17 @@
     border-radius: 8px;
     background: var(--bouquet);
     display: flex; align-items: center; justify-content: center;
-    font-size: 14px;
+    font-size: 17px;
     color: var(--bouquet-dark);
     flex-shrink: 0;
   }
 
-  .source-title { font-size: 12px; font-weight: 500; color: var(--ink); }
-  .source-sub { font-size: 11px; color: var(--ink-light); margin-top: 1px; }
+  .source-title { font-size: 14px; font-weight: 500; color: var(--ink); }
+  .source-sub { font-size: 13px; color: var(--ink-light); margin-top: 1px; }
 
   .prayer-body {
     font-family: 'Forum', serif;
-    font-size: 17px;
+    font-size: 20px;
     font-weight: 400;
     font-style: normal;
     line-height: 1.78;
@@ -265,7 +254,7 @@
     border: none;
     outline: none;
     font-family: 'DM Sans', sans-serif;
-    font-size: 13px;
+    font-size: 16px;
     color: var(--ink);
     line-height: 1.6;
     resize: none;
@@ -286,12 +275,12 @@
 
   .page-title {
     font-family: 'DM Sans', sans-serif;
-    font-size: 22px;
+    font-size: 26px;
     font-weight: 500;
     color: var(--ink);
   }
 
-  .page-sub { font-size: 12px; color: var(--ink-mid); margin-top: 3px; }
+  .page-sub { font-size: 14px; color: var(--ink-mid); margin-top: 3px; }
 
   /* REMINDER */
   .reminder-slot {
@@ -309,13 +298,13 @@
     width: 40px; height: 40px;
     border-radius: 11px;
     display: flex; align-items: center; justify-content: center;
-    font-size: 18px;
+    font-size: 22px;
     flex-shrink: 0;
   }
 
   .r-info { flex: 1; }
-  .r-time { font-size: 17px; font-weight: 500; color: var(--ink); }
-  .r-focus { font-size: 11px; color: var(--ink-mid); margin-top: 2px; }
+  .r-time { font-size: 20px; font-weight: 500; color: var(--ink); }
+  .r-focus { font-size: 13px; color: var(--ink-mid); margin-top: 2px; }
 
   .tog {
     width: 38px; height: 22px;
@@ -349,7 +338,7 @@
     border: none;
     outline: none;
     font-family: 'DM Sans', sans-serif;
-    font-size: 17px;
+    font-size: 20px;
     font-weight: 500;
     color: var(--ink);
     cursor: pointer;
@@ -359,7 +348,7 @@
   /* GRATITUDE */
   .date-label {
     padding: 8px 20px 5px;
-    font-size: 11px;
+    font-size: 13px;
     color: var(--ink-light);
     text-transform: uppercase;
     letter-spacing: 0.08em;
@@ -375,7 +364,7 @@
   }
 
   .entry-num {
-    font-size: 10px;
+    font-size: 12px;
     text-transform: uppercase;
     letter-spacing: 0.1em;
     font-weight: 500;
@@ -389,7 +378,7 @@
     border: none;
     outline: none;
     font-family: 'DM Sans', sans-serif;
-    font-size: 13px;
+    font-size: 16px;
     color: var(--ink);
     line-height: 1.6;
     resize: none;
@@ -415,7 +404,7 @@
     border: none;
     outline: none;
     font-family: 'DM Sans', sans-serif;
-    font-size: 13px;
+    font-size: 16px;
     color: var(--ink);
     line-height: 1.7;
     resize: none;
@@ -440,7 +429,7 @@
   .chip {
     padding: 6px 14px;
     border-radius: 20px;
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 500;
     white-space: nowrap;
     cursor: pointer;
@@ -465,7 +454,7 @@
 
   .arc-verse {
     font-family: 'Forum', serif;
-    font-size: 15px;
+    font-size: 18px;
     font-weight: 400;
     font-style: normal;
     line-height: 1.72;
@@ -479,14 +468,14 @@
     justify-content: space-between;
   }
 
-  .arc-ref { font-size: 12px; color: var(--bouquet-dark); font-weight: 500; }
-  .arc-tradition { font-size: 11px; color: var(--ink-light); margin-top: 2px; }
+  .arc-ref { font-size: 14px; color: var(--bouquet-dark); font-weight: 500; }
+  .arc-tradition { font-size: 13px; color: var(--ink-light); margin-top: 2px; }
 
   .heart-btn {
     background: none;
     border: none;
     cursor: pointer;
-    font-size: 18px;
+    font-size: 22px;
     color: var(--ink-light);
     padding: 2px 4px;
     transition: color 0.15s, transform 0.15s;
@@ -505,7 +494,7 @@
   }
 
   .id-label {
-    font-size: 10px;
+    font-size: 12px;
     text-transform: uppercase;
     letter-spacing: 0.12em;
     color: rgba(74,69,16,0.5);
@@ -515,14 +504,14 @@
 
   .id-truth {
     font-family: 'Forum', serif;
-    font-size: 17px;
+    font-size: 20px;
     font-weight: 500;
     line-height: 1.65;
     color: var(--bouquet-dark);
     margin-bottom: 8px;
   }
 
-  .id-source { font-size: 11px; color: rgba(74,69,16,0.55); }
+  .id-source { font-size: 13px; color: rgba(74,69,16,0.55); }
 
   /* BOTTOM NAV */
   .bottom-nav {
@@ -555,13 +544,13 @@
   .nav-item:active { opacity: 0.6; }
 
   .nav-icon {
-    font-size: 22px;
+    font-size: 26px;
     color: var(--ink-light);
     transition: color 0.15s;
   }
 
   .nav-icon.active { color: var(--cowboy); }
-  .nav-label { font-size: 10px; color: var(--ink-light); font-weight: 400; transition: color 0.15s; }
+  .nav-label { font-size: 12px; color: var(--ink-light); font-weight: 400; transition: color 0.15s; }
   .nav-label.active { color: var(--cowboy); font-weight: 500; }
 
   /* ANIMATIONS */
@@ -582,7 +571,7 @@
     transform: translateX(-50%) translateY(10px);
     background: var(--cowboy);
     color: #F5ECD8;
-    font-size: 13px;
+    font-size: 16px;
     padding: 10px 20px;
     border-radius: 20px;
     opacity: 0;
@@ -611,7 +600,7 @@
   }
 
   .dropdown-trigger-label {
-    font-size: 10px;
+    font-size: 12px;
     text-transform: uppercase;
     letter-spacing: 0.1em;
     color: var(--ink-light);
@@ -619,7 +608,7 @@
   }
 
   .dropdown-trigger-text {
-    font-size: 13px;
+    font-size: 16px;
     color: var(--ink-mid);
     margin-top: 2px;
   }
@@ -641,7 +630,7 @@
   .dropdown-body.open { display: block; }
 
   .dropdown-body-text {
-    font-size: 13px;
+    font-size: 16px;
     line-height: 1.9;
     color: var(--ink-mid);
     padding-top: 13px;
@@ -656,13 +645,9 @@
 
     <!-- ===== HOME ===== -->
     <div class="tab-content active" id="tab-home">
-      <div class="status-bar" id="status-bar">
-        <span id="clock">9:41</span>
-        <span id="status-day">Friday</span>
-      </div>
       <div class="home-header">
         <div class="home-greeting" id="greeting-text">Good morning,<br>Bonnie.</div>
-        <div class="home-date" id="home-date">Friday, June 5th</div>
+        <div class="home-date" id="home-date"></div>
         <div class="home-weather" id="home-weather">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
           Cloudy and warm today
@@ -701,7 +686,7 @@
 
       <div class="card">
         <div class="card-label">Today's intention</div>
-        <div class="card-body" style="font-size:13px; color: var(--ink);">What am I trusting God with today?</div>
+        <div class="card-body" style="font-size: 16px; color: var(--ink);">What am I trusting God with today?</div>
         <textarea class="intention-input" id="intention-input" placeholder="Write your intention here..." rows="2"></textarea>
       </div>
     </div>
@@ -733,47 +718,47 @@
 
       <div class="card">
         <div class="card-label">When the day feels full and good</div>
-        <div class="card-body"><em>"Thank You, Lord. For the light today, for the energy in my body, for the people around me. I don't want to let this day pass without telling You — I see Your goodness."</em><br><span style="font-size:11px; color: var(--ink-light); display:block; margin-top:6px;">Based on Psalm 118:24</span></div>
+        <div class="card-body"><em>"Thank You, Lord. For the light today, for the energy in my body, for the people around me. I don't want to let this day pass without telling You — I see Your goodness."</em><br><span style="font-size: 13px; color: var(--ink-light); display:block; margin-top:6px;">Based on Psalm 118:24</span></div>
       </div>
 
       <div class="card">
         <div class="card-label">When things feel ordinary and flat</div>
-        <div class="card-body"><em>"Lord, meet me in the mundane. Even in the routine, even in the quiet, help me find You here. Remind me that ordinary days in Your presence are holy ground."</em><br><span style="font-size:11px; color: var(--ink-light); display:block; margin-top:6px;">Based on Exodus 3:5</span></div>
+        <div class="card-body"><em>"Lord, meet me in the mundane. Even in the routine, even in the quiet, help me find You here. Remind me that ordinary days in Your presence are holy ground."</em><br><span style="font-size: 13px; color: var(--ink-light); display:block; margin-top:6px;">Based on Exodus 3:5</span></div>
       </div>
 
       <div class="card">
         <div class="card-label">Before starting work or a hard task</div>
-        <div class="card-body"><em>"God, I commit this work to You. May my hands be useful, my mind be clear, and my effort be an offering. Whatever I build today — I build with You."</em><br><span style="font-size:11px; color: var(--ink-light); display:block; margin-top:6px;">Based on Proverbs 16:3</span></div>
+        <div class="card-body"><em>"God, I commit this work to You. May my hands be useful, my mind be clear, and my effort be an offering. Whatever I build today — I build with You."</em><br><span style="font-size: 13px; color: var(--ink-light); display:block; margin-top:6px;">Based on Proverbs 16:3</span></div>
       </div>
 
       <div class="card">
         <div class="card-label">When you feel lost</div>
-        <div class="card-body"><em>"Lord, I don't know which way to go. Be my shepherd today. Lead me beside still waters. Restore my soul."</em><br><span style="font-size:11px; color: var(--ink-light); display:block; margin-top:6px;">Based on Psalm 23</span></div>
+        <div class="card-body"><em>"Lord, I don't know which way to go. Be my shepherd today. Lead me beside still waters. Restore my soul."</em><br><span style="font-size: 13px; color: var(--ink-light); display:block; margin-top:6px;">Based on Psalm 23</span></div>
       </div>
 
       <div class="card">
         <div class="card-label">When you feel overwhelmed</div>
-        <div class="card-body"><em>"God, I cannot carry this alone. I cast every worry, every fear, every burden at Your feet. Remind me that You are in control and I am held."</em><br><span style="font-size:11px; color: var(--ink-light); display:block; margin-top:6px;">Based on 1 Peter 5:7 and Matthew 11:28</span></div>
+        <div class="card-body"><em>"God, I cannot carry this alone. I cast every worry, every fear, every burden at Your feet. Remind me that You are in control and I am held."</em><br><span style="font-size: 13px; color: var(--ink-light); display:block; margin-top:6px;">Based on 1 Peter 5:7 and Matthew 11:28</span></div>
       </div>
 
       <div class="card">
         <div class="card-label">When you feel unworthy</div>
-        <div class="card-body"><em>"Father, remind me that I am Your child — not because I earned it, but because You chose me. Nothing I have done or failed to do can separate me from Your love."</em><br><span style="font-size:11px; color: var(--ink-light); display:block; margin-top:6px;">Based on Romans 8:38–39</span></div>
+        <div class="card-body"><em>"Father, remind me that I am Your child — not because I earned it, but because You chose me. Nothing I have done or failed to do can separate me from Your love."</em><br><span style="font-size: 13px; color: var(--ink-light); display:block; margin-top:6px;">Based on Romans 8:38–39</span></div>
       </div>
 
       <div class="card">
         <div class="card-label">When you feel far from God</div>
-        <div class="card-body"><em>"Lord, I feel distant and I don't know why. I'm not asking You to explain it. I'm just coming home, like the prodigal son. I know You are already running toward me."</em><br><span style="font-size:11px; color: var(--ink-light); display:block; margin-top:6px;">Based on Luke 15:20</span></div>
+        <div class="card-body"><em>"Lord, I feel distant and I don't know why. I'm not asking You to explain it. I'm just coming home, like the prodigal son. I know You are already running toward me."</em><br><span style="font-size: 13px; color: var(--ink-light); display:block; margin-top:6px;">Based on Luke 15:20</span></div>
       </div>
 
       <div class="card">
         <div class="card-label">At the end of the day</div>
-        <div class="card-body"><em>"Thank You for today, Lord — all of it. The parts I handled well and the parts I didn't. I release this day to You now. Give me rest, and meet me again in the morning."</em><br><span style="font-size:11px; color: var(--ink-light); display:block; margin-top:6px;">Based on Psalm 4:8</span></div>
+        <div class="card-body"><em>"Thank You for today, Lord — all of it. The parts I handled well and the parts I didn't. I release this day to You now. Give me rest, and meet me again in the morning."</em><br><span style="font-size: 13px; color: var(--ink-light); display:block; margin-top:6px;">Based on Psalm 4:8</span></div>
       </div>
 
       <div class="card">
         <div class="card-label">Prayer of complete surrender</div>
-        <div class="card-body"><em>"Lord, I do not know where I am going. I cannot see the road ahead. But I believe that the desire to please You does in fact please You. And I hope I will never do anything apart from that desire."</em><br><span style="font-size:11px; color: var(--ink-light); display:block; margin-top:6px;">Thomas Merton</span></div>
+        <div class="card-body"><em>"Lord, I do not know where I am going. I cannot see the road ahead. But I believe that the desire to please You does in fact please You. And I hope I will never do anything apart from that desire."</em><br><span style="font-size: 13px; color: var(--ink-light); display:block; margin-top:6px;">Thomas Merton</span></div>
       </div>
     </div>
 
@@ -954,7 +939,203 @@ const TEACHINGS = [
   { text: "If your compassion does not include yourself, it is incomplete.", ref: "Buddhist wisdom", tradition: "Buddhist teaching" },
   { text: "You are the sky. Everything else is just the weather.", ref: "Pema Chödrön", tradition: "Buddhist teaching" },
   { text: "There is no path to happiness: happiness is the path.", ref: "Buddhist teaching", tradition: "Buddhist teaching" },
-  { text: "Let go of what has passed. Let go of what may come. Let go of what is happening now. Don't try to figure anything out. Don't try to make anything happen. Relax, right now, and rest.", ref: "Tilopa", tradition: "Buddhist teaching" },
+  { text: "Let go of what has passed. Let go of what may come. Relax, right now, and rest.", ref: "Tilopa", tradition: "Buddhist teaching" },
+  { text: "The Lord is close to the brokenhearted and saves those who are crushed in spirit.", ref: "Psalm 34:18", tradition: "Bible" },
+  { text: "My flesh and my heart may fail, but God is the strength of my heart and my portion forever.", ref: "Psalm 73:26", tradition: "Bible" },
+  { text: "Return to your rest, my soul, for the Lord has been good to you.", ref: "Psalm 116:7", tradition: "Bible" },
+  { text: "The steadfast love of the Lord never ceases; his mercies never come to an end. They are new every morning.", ref: "Lamentations 3:22–23", tradition: "Bible" },
+  { text: "He gives strength to the weary and increases the power of the weak.", ref: "Isaiah 40:29", tradition: "Bible" },
+  { text: "When I am afraid, I put my trust in you.", ref: "Psalm 56:3", tradition: "Bible" },
+  { text: "For the Spirit God gave us does not make us timid, but gives us power, love and self-discipline.", ref: "2 Timothy 1:7", tradition: "Bible" },
+  { text: "The name of the Lord is a fortified tower; the righteous run to it and are safe.", ref: "Proverbs 18:10", tradition: "Bible" },
+  { text: "You will keep in perfect peace those whose minds are steadfast, because they trust in you.", ref: "Isaiah 26:3", tradition: "Bible" },
+  { text: "Wait for the Lord; be strong and take heart and wait for the Lord.", ref: "Psalm 27:14", tradition: "Bible" },
+  { text: "Let the morning bring me word of your unfailing love, for I have put my trust in you.", ref: "Psalm 143:8", tradition: "Bible" },
+  { text: "He heals the brokenhearted and binds up their wounds.", ref: "Psalm 147:3", tradition: "Bible" },
+  { text: "Cast your cares on the Lord and he will sustain you; he will never let the righteous be shaken.", ref: "Psalm 55:22", tradition: "Bible" },
+  { text: "Whoever dwells in the shelter of the Most High will rest in the shadow of the Almighty.", ref: "Psalm 91:1", tradition: "Bible" },
+  { text: "I sought the Lord, and he answered me; he delivered me from all my fears.", ref: "Psalm 34:4", tradition: "Bible" },
+  { text: "The Lord is my light and my salvation — whom shall I fear?", ref: "Psalm 27:1", tradition: "Bible" },
+  { text: "He who began a good work in you will carry it on to completion.", ref: "Philippians 1:6", tradition: "Bible" },
+  { text: "I am the vine; you are the branches. If you remain in me and I in you, you will bear much fruit.", ref: "John 15:5", tradition: "Bible" },
+  { text: "And we know that in all things God works for the good of those who love him.", ref: "Romans 8:28", tradition: "Bible" },
+  { text: "The Lord your God is with you wherever you go.", ref: "Joshua 1:9", tradition: "Bible" },
+  { text: "For you created my inmost being; you knit me together in my mother's womb.", ref: "Psalm 139:13", tradition: "Bible" },
+  { text: "I praise you because I am fearfully and wonderfully made.", ref: "Psalm 139:14", tradition: "Bible" },
+  { text: "Every good and perfect gift is from above, coming down from the Father of the heavenly lights.", ref: "James 1:17", tradition: "Bible" },
+  { text: "Taste and see that the Lord is good; blessed is the one who takes refuge in him.", ref: "Psalm 34:8", tradition: "Bible" },
+  { text: "Your word is a lamp for my feet, a light on my path.", ref: "Psalm 119:105", tradition: "Bible" },
+  { text: "The Lord is good to all; he has compassion on all he has made.", ref: "Psalm 145:9", tradition: "Bible" },
+  { text: "Delight yourself in the Lord, and he will give you the desires of your heart.", ref: "Psalm 37:4", tradition: "Bible" },
+  { text: "The righteous person may have many troubles, but the Lord delivers him from them all.", ref: "Psalm 34:19", tradition: "Bible" },
+  { text: "I am with you and will watch over you wherever you go.", ref: "Genesis 28:15", tradition: "Bible" },
+  { text: "Ask and it will be given to you; seek and you will find; knock and the door will be opened to you.", ref: "Matthew 7:7", tradition: "Bible" },
+  { text: "Come near to God and he will come near to you.", ref: "James 4:8", tradition: "Bible" },
+  { text: "He has told you, O man, what is good; and what does the Lord require of you but to do justice, and to love kindness, and to walk humbly with your God.", ref: "Micah 6:8", tradition: "Bible" },
+  { text: "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me.", ref: "Psalm 23:4", tradition: "Bible" },
+  { text: "Be still before the Lord and wait patiently for him.", ref: "Psalm 37:7", tradition: "Bible" },
+  { text: "The Lord bless you and keep you; the Lord make his face shine on you and be gracious to you.", ref: "Numbers 6:24–25", tradition: "Bible" },
+  { text: "Blessed are the pure in heart, for they will see God.", ref: "Matthew 5:8", tradition: "Bible" },
+  { text: "Blessed are the peacemakers, for they will be called children of God.", ref: "Matthew 5:9", tradition: "Bible" },
+  { text: "You are the light of the world. A town built on a hill cannot be hidden.", ref: "Matthew 5:14", tradition: "Bible" },
+  { text: "Rejoice always, pray continually, give thanks in all circumstances.", ref: "1 Thessalonians 5:16–18", tradition: "Bible" },
+  { text: "Now may the Lord of peace himself give you peace at all times and in every way.", ref: "2 Thessalonians 3:16", tradition: "Bible" },
+  { text: "Let us hold unswervingly to the hope we profess, for he who promised is faithful.", ref: "Hebrews 10:23", tradition: "Bible" },
+  { text: "See what great love the Father has lavished on us, that we should be called children of God.", ref: "1 John 3:1", tradition: "Bible" },
+  { text: "There is no fear in love. But perfect love drives out fear.", ref: "1 John 4:18", tradition: "Bible" },
+  { text: "We love because he first loved us.", ref: "1 John 4:19", tradition: "Bible" },
+  { text: "For God so loved the world that he gave his one and only Son.", ref: "John 3:16", tradition: "Bible" },
+  { text: "Jesus said: I am the resurrection and the life. The one who believes in me will live, even though they die.", ref: "John 11:25", tradition: "Bible" },
+  { text: "My grace is sufficient for you, for my power is made perfect in weakness.", ref: "2 Corinthians 12:9", tradition: "Bible" },
+  { text: "If God is for us, who can be against us?", ref: "Romans 8:31", tradition: "Bible" },
+  { text: "Do not conform to the pattern of this world, but be transformed by the renewing of your mind.", ref: "Romans 12:2", tradition: "Bible" },
+  { text: "Love is patient, love is kind. It does not envy, it does not boast, it is not proud.", ref: "1 Corinthians 13:4", tradition: "Bible" },
+  { text: "And now these three remain: faith, hope and love. But the greatest of these is love.", ref: "1 Corinthians 13:13", tradition: "Bible" },
+  { text: "I have been crucified with Christ and I no longer live, but Christ lives in me.", ref: "Galatians 2:20", tradition: "Bible" },
+  { text: "For it is by grace you have been saved, through faith — and this is not from yourselves, it is the gift of God.", ref: "Ephesians 2:8", tradition: "Bible" },
+  { text: "Be strong in the Lord and in his mighty power.", ref: "Ephesians 6:10", tradition: "Bible" },
+  { text: "Let your gentleness be evident to all. The Lord is near.", ref: "Philippians 4:5", tradition: "Bible" },
+  { text: "I can do all this through him who gives me strength.", ref: "Philippians 4:13", tradition: "Bible" },
+  { text: "Let the peace of Christ rule in your hearts.", ref: "Colossians 3:15", tradition: "Bible" },
+  { text: "Whatever you do, work at it with all your heart, as working for the Lord.", ref: "Colossians 3:23", tradition: "Bible" },
+  { text: "The Lord is faithful, and he will strengthen you and protect you from the evil one.", ref: "2 Thessalonians 3:3", tradition: "Bible" },
+  { text: "For the word of God is alive and active. Sharper than any double-edged sword.", ref: "Hebrews 4:12", tradition: "Bible" },
+  { text: "Let us then approach God's throne of grace with confidence.", ref: "Hebrews 4:16", tradition: "Bible" },
+  { text: "Faith is confidence in what we hope for and assurance about what we do not see.", ref: "Hebrews 11:1", tradition: "Bible" },
+  { text: "Let us run with perseverance the race marked out for us, fixing our eyes on Jesus.", ref: "Hebrews 12:1–2", tradition: "Bible" },
+  { text: "Consider it pure joy whenever you face trials of many kinds, because the testing of your faith produces perseverance.", ref: "James 1:2–3", tradition: "Bible" },
+  { text: "If any of you lacks wisdom, you should ask God, who gives generously to all without finding fault.", ref: "James 1:5", tradition: "Bible" },
+  { text: "Humble yourselves before the Lord, and he will lift you up.", ref: "James 4:10", tradition: "Bible" },
+  { text: "The prayer of a righteous person is powerful and effective.", ref: "James 5:16", tradition: "Bible" },
+  { text: "His divine power has given us everything we need for a godly life.", ref: "2 Peter 1:3", tradition: "Bible" },
+  { text: "I know the plans I have for you — plans to prosper you and not to harm you.", ref: "Jeremiah 29:11", tradition: "Bible" },
+  { text: "Call to me and I will answer you and tell you great and unsearchable things you do not know.", ref: "Jeremiah 33:3", tradition: "Bible" },
+  { text: "For I am the Lord your God who takes hold of your right hand and says: Do not fear; I will help you.", ref: "Isaiah 41:13", tradition: "Bible" },
+  { text: "Fear not, for I have redeemed you; I have summoned you by name; you are mine.", ref: "Isaiah 43:1", tradition: "Bible" },
+  { text: "When you pass through the waters, I will be with you; and when you pass through the rivers, they will not sweep over you.", ref: "Isaiah 43:2", tradition: "Bible" },
+  { text: "For my thoughts are not your thoughts, neither are your ways my ways, declares the Lord.", ref: "Isaiah 55:8", tradition: "Bible" },
+  { text: "So do not fear, for I am with you; do not be dismayed, for I am your God.", ref: "Isaiah 41:10", tradition: "Bible" },
+  { text: "The Lord is my shepherd, I lack nothing.", ref: "Psalm 23:1", tradition: "Bible" },
+  { text: "He makes me lie down in green pastures, he leads me beside quiet waters, he refreshes my soul.", ref: "Psalm 23:2–3", tradition: "Bible" },
+  { text: "Surely goodness and love will follow me all the days of my life.", ref: "Psalm 23:6", tradition: "Bible" },
+  { text: "How priceless is your unfailing love, O God! People take refuge in the shadow of your wings.", ref: "Psalm 36:7", tradition: "Bible" },
+  { text: "The Lord is my strength and my shield; my heart trusts in him, and he helps me.", ref: "Psalm 28:7", tradition: "Bible" },
+  { text: "Weeping may stay for the night, but rejoicing comes in the morning.", ref: "Psalm 30:5", tradition: "Bible" },
+  { text: "Be strong and courageous. Do not be afraid or terrified because of them, for the Lord your God goes with you.", ref: "Deuteronomy 31:6", tradition: "Bible" },
+  { text: "The joy of the Lord is your strength.", ref: "Nehemiah 8:10", tradition: "Bible" },
+  { text: "With man this is impossible, but with God all things are possible.", ref: "Matthew 19:26", tradition: "Bible" },
+  { text: "Jesus said: Peace I leave with you; my peace I give you. I do not give to you as the world gives.", ref: "John 14:27", tradition: "Bible" },
+  { text: "Whoever believes in me, as Scripture has said, rivers of living water will flow from within them.", ref: "John 7:38", tradition: "Bible" },
+  { text: "I am the light of the world. Whoever follows me will never walk in darkness, but will have the light of life.", ref: "John 8:12", tradition: "Bible" },
+  { text: "Very truly I tell you, whoever hears my word and believes him who sent me has eternal life.", ref: "John 5:24", tradition: "Bible" },
+  { text: "I am the way and the truth and the life.", ref: "John 14:6", tradition: "Bible" },
+  { text: "Do not let your hearts be troubled. You believe in God; believe also in me.", ref: "John 14:1", tradition: "Bible" },
+  { text: "Greater love has no one than this: to lay down one's life for one's friends.", ref: "John 15:13", tradition: "Bible" },
+  { text: "I have told you these things, so that in me you may have peace. In this world you will have trouble. But take heart! I have overcome the world.", ref: "John 16:33", tradition: "Bible" },
+  { text: "Allah does not burden a soul beyond that it can bear.", ref: "Quran 2:286", tradition: "Quran" },
+  { text: "And He is with you wherever you are.", ref: "Quran 57:4", tradition: "Quran" },
+  { text: "Unquestionably, to Allah belongs whatever is in the heavens and the earth.", ref: "Quran 10:55", tradition: "Quran" },
+  { text: "And if you are grateful, I will surely increase you in favor.", ref: "Quran 14:7", tradition: "Quran" },
+  { text: "My mercy encompasses all things.", ref: "Quran 7:156", tradition: "Quran" },
+  { text: "He is the First and the Last, the Evident and the Immanent.", ref: "Quran 57:3", tradition: "Quran" },
+  { text: "Indeed, Allah is with those who are patient.", ref: "Quran 8:46", tradition: "Quran" },
+  { text: "And whoever fears Allah — He will make for him a way out and will provide for him from where he does not expect.", ref: "Quran 65:2–3", tradition: "Quran" },
+  { text: "Allah intends for you ease and does not intend for you hardship.", ref: "Quran 2:185", tradition: "Quran" },
+  { text: "Whoever does righteousness, whether male or female, while being a believer — We will surely cause him to live a good life.", ref: "Quran 16:97", tradition: "Quran" },
+  { text: "And seek help through patience and prayer. Indeed, it is difficult except for the humbly submissive.", ref: "Quran 2:45", tradition: "Quran" },
+  { text: "Indeed, with every difficulty comes relief.", ref: "Quran 94:6", tradition: "Quran" },
+  { text: "Say: Nothing will ever befall us except what Allah has decreed for us. He is our protector.", ref: "Quran 9:51", tradition: "Quran" },
+  { text: "Your Lord has not forsaken you, nor has He become displeased.", ref: "Quran 93:3", tradition: "Quran" },
+  { text: "And He found you lost and guided you.", ref: "Quran 93:7", tradition: "Quran" },
+  { text: "Is not Allah sufficient for His servant?", ref: "Quran 39:36", tradition: "Quran" },
+  { text: "We are closer to him than his jugular vein.", ref: "Quran 50:16", tradition: "Quran" },
+  { text: "When My servants ask you about Me, I am near. I respond to the call of the caller when he calls upon Me.", ref: "Quran 2:186", tradition: "Quran" },
+  { text: "Rely upon Allah. Indeed, Allah loves those who rely upon Him.", ref: "Quran 3:159", tradition: "Quran" },
+  { text: "Do not grieve; indeed Allah is with us.", ref: "Quran 9:40", tradition: "Quran" },
+  { text: "Three things cannot be long hidden: the sun, the moon, and the truth.", ref: "Siddhartha Gautama", tradition: "Buddhist teaching" },
+  { text: "In the end, only three things matter: how much you loved, how gently you lived, and how gracefully you let go of things not meant for you.", ref: "Buddhist wisdom", tradition: "Buddhist teaching" },
+  { text: "The mind is everything. What you think you become.", ref: "Buddhist teaching", tradition: "Buddhist teaching" },
+  { text: "Thousands of candles can be lighted from a single candle, and the life of the candle will not be shortened. Happiness never decreases by being shared.", ref: "Buddhist teaching", tradition: "Buddhist teaching" },
+  { text: "Do not dwell in the past, do not dream of the future, concentrate the mind on the present moment.", ref: "Buddhist teaching", tradition: "Buddhist teaching" },
+  { text: "The secret of health for both mind and body is not to mourn for the past, worry about the future, but to live in the present moment wisely and earnestly.", ref: "Buddhist teaching", tradition: "Buddhist teaching" },
+  { text: "When you realize how perfect everything is, you will tilt your head back and laugh at the sky.", ref: "Buddhist teaching", tradition: "Buddhist teaching" },
+  { text: "To understand everything is to forgive everything.", ref: "Buddhist wisdom", tradition: "Buddhist teaching" },
+  { text: "Pain is certain, suffering is optional.", ref: "Buddhist teaching", tradition: "Buddhist teaching" },
+  { text: "Each morning we are born again. What we do today is what matters most.", ref: "Buddhist teaching", tradition: "Buddhist teaching" },
+  { text: "Holding onto anger is like drinking poison and expecting the other person to die.", ref: "Buddhist wisdom", tradition: "Buddhist teaching" },
+  { text: "The root of suffering is attachment.", ref: "Buddhist teaching", tradition: "Buddhist teaching" },
+  { text: "If your mind is empty, it is always ready for anything, it is open to everything.", ref: "Shunryu Suzuki", tradition: "Buddhist teaching" },
+  { text: "Before enlightenment, chop wood and carry water. After enlightenment, chop wood and carry water.", ref: "Zen teaching", tradition: "Buddhist teaching" },
+  { text: "No one saves us but ourselves. No one can and no one may. We ourselves must walk the path.", ref: "Dhammapada", tradition: "Buddhist teaching" },
+  { text: "A generous heart, kind speech, and a life of service and compassion are the things which renew humanity.", ref: "Buddhist teaching", tradition: "Buddhist teaching" },
+  { text: "May all beings have happiness and the causes of happiness.", ref: "Metta prayer", tradition: "Buddhist teaching" },
+  { text: "May all beings be free from suffering and the causes of suffering.", ref: "Metta prayer", tradition: "Buddhist teaching" },
+  { text: "Drop by drop is the water pot filled. Likewise, the wise man, gathering it little by little, fills himself with good.", ref: "Dhammapada", tradition: "Buddhist teaching" },
+  { text: "To live a pure unselfish life, one must count nothing as one's own in the midst of abundance.", ref: "Buddhist teaching", tradition: "Buddhist teaching" },
+  { text: "Surrender to what is. Let go of what was. Have faith in what will be.", ref: "Sonia Ricotti", tradition: "Universal wisdom" },
+  { text: "You cannot protect yourself from sadness without protecting yourself from happiness.", ref: "Jonathan Safran Foer", tradition: "Universal wisdom" },
+  { text: "What lies behind us and what lies before us are tiny matters compared to what lies within us.", ref: "Ralph Waldo Emerson", tradition: "Universal wisdom" },
+  { text: "Not all those who wander are lost.", ref: "J.R.R. Tolkien", tradition: "Universal wisdom" },
+  { text: "Everything you've ever wanted is on the other side of fear.", ref: "George Addair", tradition: "Universal wisdom" },
+  { text: "The present moment always will have been.", ref: "Universal wisdom", tradition: "Universal wisdom" },
+  { text: "Be the change you wish to see in the world.", ref: "Mahatma Gandhi", tradition: "Universal wisdom" },
+  { text: "In the middle of difficulty lies opportunity.", ref: "Albert Einstein", tradition: "Universal wisdom" },
+  { text: "Life is not measured by the number of breaths we take, but by the moments that take our breath away.", ref: "Universal wisdom", tradition: "Universal wisdom" },
+  { text: "The only way out is through.", ref: "Robert Frost", tradition: "Universal wisdom" },
+  { text: "Start where you are. Use what you have. Do what you can.", ref: "Arthur Ashe", tradition: "Universal wisdom" },
+  { text: "Courage doesn't always roar. Sometimes courage is the quiet voice at the end of the day saying: I will try again tomorrow.", ref: "Mary Anne Radmacher", tradition: "Universal wisdom" },
+  { text: "Fall seven times, stand up eight.", ref: "Japanese proverb", tradition: "Universal wisdom" },
+  { text: "The most beautiful thing we can experience is the mysterious.", ref: "Albert Einstein", tradition: "Universal wisdom" },
+  { text: "You are enough. You have always been enough.", ref: "Universal wisdom", tradition: "Universal wisdom" },
+  { text: "What you seek is seeking you.", ref: "Rumi", tradition: "Universal wisdom" },
+  { text: "Out beyond ideas of wrongdoing and rightdoing, there is a field. I'll meet you there.", ref: "Rumi", tradition: "Universal wisdom" },
+  { text: "Sell your cleverness and buy bewilderment.", ref: "Rumi", tradition: "Universal wisdom" },
+  { text: "The wound is the place where the Light enters you.", ref: "Rumi", tradition: "Universal wisdom" },
+  { text: "Let yourself be silently drawn by the strange pull of what you really love. It will not lead you astray.", ref: "Rumi", tradition: "Universal wisdom" },
+  { text: "Yesterday I was clever, so I wanted to change the world. Today I am wise, so I am changing myself.", ref: "Rumi", tradition: "Universal wisdom" },
+  { text: "When you do things from your soul, you feel a river moving in you, a joy.", ref: "Rumi", tradition: "Universal wisdom" },
+  { text: "Wherever you are, and whatever you do, be in love.", ref: "Rumi", tradition: "Universal wisdom" },
+  { text: "Live life as if everything is rigged in your favor.", ref: "Rumi", tradition: "Universal wisdom" },
+  { text: "Shine like the universe is yours.", ref: "Rumi", tradition: "Universal wisdom" },
+  { text: "Do not be satisfied with the stories that come before you. Unfold your own myth.", ref: "Rumi", tradition: "Universal wisdom" },
+  { text: "Patience is not the ability to wait, but the ability to keep a good attitude while waiting.", ref: "Universal wisdom", tradition: "Universal wisdom" },
+  { text: "Hope is being able to see that there is light despite all the darkness.", ref: "Desmond Tutu", tradition: "Universal wisdom" },
+  { text: "If you want to fly, give up everything that weighs you down.", ref: "Buddhist wisdom", tradition: "Universal wisdom" },
+  { text: "Every moment is a fresh beginning.", ref: "T.S. Eliot", tradition: "Universal wisdom" },
+  { text: "We know what we are, but know not what we may be.", ref: "William Shakespeare", tradition: "Universal wisdom" },
+  { text: "It always seems impossible until it's done.", ref: "Nelson Mandela", tradition: "Universal wisdom" },
+  { text: "The best time to plant a tree was twenty years ago. The second best time is now.", ref: "Chinese proverb", tradition: "Universal wisdom" },
+  { text: "He who has a why to live can bear almost any how.", ref: "Friedrich Nietzsche", tradition: "Universal wisdom" },
+  { text: "I am not what happened to me. I am what I choose to become.", ref: "Carl Jung", tradition: "Universal wisdom" },
+  { text: "Your task is not to seek for love, but merely to seek and find all the barriers within yourself that you have built against it.", ref: "Rumi", tradition: "Universal wisdom" },
+  { text: "The quieter you become, the more you can hear.", ref: "Ram Dass", tradition: "Universal wisdom" },
+  { text: "We are not human beings having a spiritual experience. We are spiritual beings having a human experience.", ref: "Pierre Teilhard de Chardin", tradition: "Universal wisdom" },
+  { text: "In the middle of every difficulty lies opportunity.", ref: "Albert Einstein", tradition: "Universal wisdom" },
+  { text: "Act as if what you do makes a difference. It does.", ref: "William James", tradition: "Universal wisdom" },
+  { text: "Real generosity toward the future lies in giving all to the present.", ref: "Albert Camus", tradition: "Universal wisdom" },
+  { text: "Sometimes the most important thing in a whole day is the rest we take between two deep breaths.", ref: "Etty Hillesum", tradition: "Universal wisdom" },
+  { text: "To love is nothing. To be loved is something. But to love and be loved, that's everything.", ref: "T. Tolis", tradition: "Universal wisdom" },
+  { text: "In the depth of winter, I finally learned that within me there lay an invincible summer.", ref: "Albert Camus", tradition: "Universal wisdom" },
+  { text: "The only person you are destined to become is the person you decide to be.", ref: "Ralph Waldo Emerson", tradition: "Universal wisdom" },
+  { text: "You don't have to be great to start, but you have to start to be great.", ref: "Zig Ziglar", tradition: "Universal wisdom" },
+  { text: "God, grant me the serenity to accept the things I cannot change, courage to change the things I can, and wisdom to know the difference.", ref: "Serenity Prayer", tradition: "Universal wisdom" },
+  { text: "To everything there is a season, and a time for every matter under heaven.", ref: "Ecclesiastes 3:1", tradition: "Bible" },
+  { text: "He has made everything beautiful in its time.", ref: "Ecclesiastes 3:11", tradition: "Bible" },
+  { text: "Two are better than one, because they have a good return for their labor.", ref: "Ecclesiastes 4:9", tradition: "Bible" },
+  { text: "The heart of man plans his way, but the Lord establishes his steps.", ref: "Proverbs 16:9", tradition: "Bible" },
+  { text: "A cheerful heart is good medicine.", ref: "Proverbs 17:22", tradition: "Bible" },
+  { text: "Where there is no vision, the people perish.", ref: "Proverbs 29:18", tradition: "Bible" },
+  { text: "Charm is deceptive and beauty is fleeting; but a woman who fears the Lord is to be praised.", ref: "Proverbs 31:30", tradition: "Bible" },
+  { text: "The Lord does not look at the things people look at. People look at the outward appearance, but the Lord looks at the heart.", ref: "1 Samuel 16:7", tradition: "Bible" },
+  { text: "Have I not commanded you? Be strong and courageous. Do not be afraid; do not be discouraged.", ref: "Joshua 1:9", tradition: "Bible" },
+  { text: "But those who hope in the Lord will renew their strength. They will soar on wings like eagles.", ref: "Isaiah 40:31", tradition: "Bible" },
+  { text: "For I hold you by your right hand — I, the Lord your God. And I say to you, do not be afraid. I am here to help you.", ref: "Isaiah 41:13", tradition: "Bible" },
+  { text: "Do not fear, for I am with you; do not be dismayed, for I am your God. I will strengthen you and help you.", ref: "Isaiah 41:10", tradition: "Bible" },
+  { text: "He was despised and rejected — a man of sorrows, acquainted with deepest grief.", ref: "Isaiah 53:3", tradition: "Bible" },
+  { text: "He was pierced for our transgressions; he was crushed for our iniquities. The punishment that brought us peace was on him.", ref: "Isaiah 53:5", tradition: "Bible" },
+  { text: "Peace, peace to those far and near, says the Lord. And I will heal them.", ref: "Isaiah 57:19", tradition: "Bible" },
+  { text: "The Spirit of the Sovereign Lord is on me, because the Lord has anointed me to proclaim good news to the poor.", ref: "Isaiah 61:1", tradition: "Bible" },
+  { text: "He has sent me to bind up the brokenhearted, to proclaim freedom for the captives.", ref: "Isaiah 61:1", tradition: "Bible" },
 ];
 
 const DAILY_PRAYERS = [
@@ -966,6 +1147,95 @@ const DAILY_PRAYERS = [
   { title: "Dua for anxiety and sorrow", sub: "Islamic prayer", text: "O Allah, I am Your servant. My forelock is in Your hand. Your command over me is forever executed. I ask You by every name belonging to You — make the Quran the spring of my heart, and a light out of my darkness." },
   { title: "Prayer of surrender", sub: "Universal · Inspired by Thomas Merton", text: "Lord, I do not know where I am going. I cannot see the road ahead of me. I cannot know for certain where it will end. But I believe that the desire to please You does in fact please You. And I hope that I will never do anything apart from that desire." },
   { title: "Psalm 46 — God is our refuge", sub: "Bible · Psalm of strength", text: "God is our refuge and strength, an ever-present help in trouble. Therefore we will not fear, though the earth gives way. Be still and know that I am God." },
+  { title: "Psalm 139 — You have searched me", sub: "Bible · Psalm of intimacy with God", text: "Lord, You have searched me and You know me. You know when I sit and when I rise. You perceive my thoughts from afar. Such knowledge is too wonderful for me. Where can I go from Your Spirit? Where can I flee from Your presence?" },
+  { title: "Psalm 51 — Create in me a clean heart", sub: "Bible · Psalm of repentance", text: "Create in me a pure heart, O God, and renew a steadfast spirit within me. Do not cast me from Your presence or take Your Holy Spirit from me. Restore to me the joy of Your salvation." },
+  { title: "Psalm 27 — The Lord is my light", sub: "Bible · Psalm of courage", text: "The Lord is my light and my salvation — whom shall I fear? The Lord is the stronghold of my life — of whom shall I be afraid? Wait for the Lord; be strong and take heart." },
+  { title: "Isaiah 40 — Renewed strength", sub: "Bible · Prophet Isaiah", text: "He gives strength to the weary and increases the power of the weak. Even youths grow tired and weary, and young men stumble and fall; but those who hope in the Lord will renew their strength." },
+  { title: "Psalm 91 — Dwelling in God's shelter", sub: "Bible · Psalm of protection", text: "Whoever dwells in the shelter of the Most High will rest in the shadow of the Almighty. He is my refuge and my fortress, my God, in whom I trust. For He will command his angels to guard you in all your ways." },
+  { title: "John 15 — Remain in me", sub: "Bible · Words of Jesus", text: "I am the vine; you are the branches. If you remain in me and I in you, you will bear much fruit; apart from me you can do nothing. As the Father has loved me, so have I loved you. Now remain in my love." },
+  { title: "Romans 8 — More than conquerors", sub: "Bible · Paul's letter to Rome", text: "I am convinced that neither death nor life, neither angels nor demons, neither the present nor the future, nor any powers, neither height nor depth, nor anything else in all creation, will be able to separate us from the love of God." },
+  { title: "Philippians 4 — The peace that passes understanding", sub: "Bible · Paul's letter to Philippi", text: "Do not be anxious about anything, but in every situation present your requests to God. And the peace of God, which transcends all understanding, will guard your hearts and your minds in Christ Jesus." },
+  { title: "Matthew 11 — Come to me", sub: "Bible · Words of Jesus", text: "Come to me, all you who are weary and burdened, and I will give you rest. Take my yoke upon you and learn from me, for I am gentle and humble in heart, and you will find rest for your souls." },
+  { title: "Jeremiah 29 — Plans to prosper you", sub: "Bible · Prophet Jeremiah", text: "For I know the plans I have for you — plans to prosper you and not to harm you, plans to give you hope and a future. Then you will call on me and come and pray to me, and I will listen to you." },
+  { title: "Psalm 34 — Taste and see", sub: "Bible · Psalm of praise", text: "I will extol the Lord at all times; his praise will always be on my lips. I sought the Lord, and he answered me; he delivered me from all my fears. Taste and see that the Lord is good." },
+  { title: "Lamentations 3 — New every morning", sub: "Bible · Book of Lamentations", text: "Because of the Lord's great love we are not consumed, for his compassions never fail. They are new every morning; great is your faithfulness. I say to myself: the Lord is my portion; therefore I will wait for him." },
+  { title: "Psalm 62 — Rest in God alone", sub: "Bible · Psalm of rest", text: "Truly my soul finds rest in God; my salvation comes from him. Truly he is my rock and my salvation; he is my fortress, I will never be shaken. Trust in him at all times, you people; pour out your hearts to him." },
+  { title: "John 14 — Do not be troubled", sub: "Bible · Words of Jesus", text: "Do not let your hearts be troubled. You believe in God; believe also in me. Peace I leave with you; my peace I give you. I do not give to you as the world gives. Do not let your hearts be troubled and do not be afraid." },
+  { title: "Psalm 40 — A new song", sub: "Bible · Psalm of deliverance", text: "I waited patiently for the Lord; he turned to me and heard my cry. He lifted me out of the slimy pit, out of the mud and mire; he set my feet on a rock and gave me a firm place to stand. He put a new song in my mouth." },
+  { title: "2 Corinthians 4 — Light in the darkness", sub: "Bible · Paul's letter", text: "We are hard pressed on every side, but not crushed; perplexed, but not in despair; persecuted, but not abandoned; struck down, but not destroyed. For our light and momentary troubles are achieving for us an eternal glory." },
+  { title: "Psalm 37 — Delight in the Lord", sub: "Bible · Psalm of trust", text: "Do not fret because of those who are evil or be envious of those who do wrong. Trust in the Lord and do good; dwell in the land and enjoy safe pasture. Delight yourself in the Lord and he will give you the desires of your heart." },
+  { title: "Matthew 6 — Do not worry", sub: "Bible · Sermon on the Mount", text: "Therefore do not worry about tomorrow, for tomorrow will worry about itself. Each day has enough trouble of its own. But seek first his kingdom and his righteousness, and all these things will be given to you as well." },
+  { title: "Psalm 16 — You will not abandon me", sub: "Bible · Psalm of trust", text: "I keep my eyes always on the Lord. With him at my right hand, I will not be shaken. Therefore my heart is glad and my tongue rejoices; my body also will rest secure. You make known to me the path of life." },
+  { title: "Hebrews 12 — Fix your eyes on Jesus", sub: "Bible · Letter to the Hebrews", text: "Let us run with perseverance the race marked out for us, fixing our eyes on Jesus, the pioneer and perfecter of faith. For the joy set before him he endured the cross, scorning its shame, and sat down at the right hand of the throne of God." },
+  { title: "Psalm 55 — Cast your cares", sub: "Bible · Psalm of trust", text: "My heart is in anguish within me. But I call to God, and the Lord saves me. Evening, morning and noon I cry out in distress, and he hears my voice. Cast your cares on the Lord and he will sustain you." },
+  { title: "Isaiah 43 — I have called you by name", sub: "Bible · Prophet Isaiah", text: "Do not fear, for I have redeemed you; I have summoned you by name; you are mine. When you pass through the waters, I will be with you; and when you pass through the rivers, they will not sweep over you." },
+  { title: "Psalm 73 — God is my strength", sub: "Bible · Psalm of faith through doubt", text: "My flesh and my heart may fail, but God is the strength of my heart and my portion forever. Those who are far from You will perish; but as for me, it is good to be near God. I have made the Sovereign Lord my refuge." },
+  { title: "Ephesians 3 — Rooted in love", sub: "Bible · Paul's letter to Ephesus", text: "I pray that you, being rooted and established in love, may have power to grasp how wide and long and high and deep is the love of Christ, and to know this love that surpasses knowledge — that you may be filled to the measure of all the fullness of God." },
+  { title: "1 Peter 5 — Cast your anxiety", sub: "Bible · Peter's letter", text: "Humble yourselves, therefore, under God's mighty hand, that he may lift you up in due time. Cast all your anxiety on him because he cares for you. And the God of all grace, who called you to his eternal glory in Christ, will himself restore you." },
+  { title: "Psalm 103 — Bless the Lord", sub: "Bible · Psalm of praise", text: "Bless the Lord, O my soul, and all that is within me bless his holy name. He forgives all your sins and heals all your diseases; he redeems your life from the pit and crowns you with love and compassion." },
+  { title: "Numbers 6 — The Priestly Blessing", sub: "Bible · Ancient blessing", text: "The Lord bless you and keep you; the Lord make his face shine on you and be gracious to you; the Lord turn his face toward you and give you peace." },
+  { title: "Psalm 84 — Dwelling in Your house", sub: "Bible · Psalm of longing", text: "How lovely is your dwelling place, Lord Almighty! My soul yearns, even faints, for the courts of the Lord. Better is one day in your courts than a thousand elsewhere." },
+  { title: "Colossians 3 — Set your minds on things above", sub: "Bible · Paul's letter to Colossae", text: "Since, then, you have been raised with Christ, set your hearts on things above. Let the peace of Christ rule in your hearts. And whatever you do, whether in word or deed, do it all in the name of the Lord Jesus, giving thanks to God the Father." },
+  { title: "Psalm 42 — Hope in God", sub: "Bible · Psalm of longing", text: "As the deer pants for streams of water, so my soul pants for you, my God. My soul thirsts for God, for the living God. Why, my soul, are you downcast? Put your hope in God, for I will yet praise him, my Savior and my God." },
+  { title: "1 Corinthians 13 — The greatest of these", sub: "Bible · Paul on love", text: "Love is patient, love is kind. It does not envy, it does not boast, it is not proud. It always protects, always trusts, always hopes, always perseveres. Love never fails. And now these three remain: faith, hope and love. The greatest of these is love." },
+  { title: "Psalm 86 — Teach me your way", sub: "Bible · Prayer of David", text: "Hear me, Lord, and answer me, for I am poor and needy. You are my God; save your servant who trusts in you. Teach me your way, Lord, that I may rely on your faithfulness; give me an undivided heart, that I may fear your name." },
+  { title: "James 1 — Wisdom from above", sub: "Bible · Letter of James", text: "If any of you lacks wisdom, you should ask God, who gives generously to all without finding fault, and it will be given to you. Every good and perfect gift is from above, coming down from the Father of the heavenly lights." },
+  { title: "Psalm 18 — My strength and my song", sub: "Bible · Psalm of deliverance", text: "I love you, Lord, my strength. The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold." },
+  { title: "Revelation 21 — All things new", sub: "Bible · Book of Revelation", text: "He who was seated on the throne said: I am making everything new. He will wipe every tear from their eyes. There will be no more death or mourning or crying or pain, for the old order of things has passed away." },
+  { title: "Psalm 145 — Great is the Lord", sub: "Bible · Psalm of praise", text: "The Lord is gracious and compassionate, slow to anger and rich in love. The Lord is good to all; he has compassion on all he has made. The Lord is near to all who call on him, to all who call on him in truth." },
+  { title: "Luke 15 — The lost sheep", sub: "Bible · Parable of Jesus", text: "Suppose one of you has a hundred sheep and loses one of them. Doesn't he leave the ninety-nine and go after the lost sheep until he finds it? And when he finds it, he joyfully puts it on his shoulders. There is more rejoicing in heaven over one sinner who repents." },
+  { title: "Psalm 131 — Still and quiet soul", sub: "Bible · Psalm of humility", text: "My heart is not lifted up; my eyes are not raised too high. I have calmed and quieted my soul, like a weaned child with its mother; like a weaned child is my soul within me. O Israel, hope in the Lord from this time forth and forevermore." },
+  { title: "Isaiah 26 — Perfect peace", sub: "Bible · Prophet Isaiah", text: "You will keep in perfect peace those whose minds are steadfast, because they trust in you. Trust in the Lord forever, for the Lord, the Lord himself, is the Rock eternal." },
+  { title: "Matthew 5 — Beatitudes", sub: "Bible · Sermon on the Mount", text: "Blessed are the poor in spirit, for theirs is the kingdom of heaven. Blessed are those who mourn, for they will be comforted. Blessed are the meek, for they will inherit the earth. Blessed are those who hunger and thirst for righteousness, for they will be filled." },
+  { title: "Psalm 22 — My God, why have you forsaken me?", sub: "Bible · Psalm of anguish and faith", text: "My God, my God, why have you forsaken me? Why are you so far from saving me? Yet you are enthroned as the Holy One. Our ancestors cried out to you and were saved; they trusted in you and were not put to shame." },
+  { title: "Galatians 5 — Fruit of the Spirit", sub: "Bible · Paul's letter to Galatia", text: "The fruit of the Spirit is love, joy, peace, forbearance, kindness, goodness, faithfulness, gentleness and self-control. Against such things there is no law. Since we live by the Spirit, let us keep in step with the Spirit." },
+  { title: "Psalm 30 — Weeping may last the night", sub: "Bible · Psalm of testimony", text: "Weeping may stay for the night, but rejoicing comes in the morning. You turned my wailing into dancing; you removed my sackcloth and clothed me with joy, that my heart may sing your praises and not be silent." },
+  { title: "Zephaniah 3 — He rejoices over you", sub: "Bible · Prophet Zephaniah", text: "The Lord your God is with you, the Mighty Warrior who saves. He will take great delight in you; in his love he will no longer rebuke you, but will rejoice over you with singing." },
+  { title: "Psalm 63 — Earnest seeking", sub: "Bible · Psalm of longing", text: "You, God, are my God, earnestly I seek you; I thirst for you, my whole being longs for you, in a dry and parched land where there is no water. Your love is better than life; my lips will glorify you." },
+  { title: "Romans 15 — God of hope", sub: "Bible · Paul's letter to Rome", text: "May the God of hope fill you with all joy and peace as you trust in him, so that you may overflow with hope by the power of the Holy Spirit." },
+  { title: "Psalm 143 — Morning prayer", sub: "Bible · Psalm of dependence", text: "Let the morning bring me word of your unfailing love, for I have put my trust in you. Show me the way I should go, for to you I entrust my life. Teach me to do your will, for you are my God." },
+  { title: "2 Timothy 1 — Not a spirit of fear", sub: "Bible · Paul's letter to Timothy", text: "For the Spirit God gave us does not make us timid, but gives us power, love and self-discipline. So do not be ashamed of the testimony about our Lord. Join with me in suffering for the gospel, by the power of God." },
+  { title: "Joshua 1 — Be strong and courageous", sub: "Bible · Book of Joshua", text: "Be strong and very courageous. Keep this Book of the Law always on your lips; meditate on it day and night, so that you may be careful to do everything written in it. Then you will be prosperous and successful. Do not be afraid; do not be discouraged." },
+  { title: "Psalm 32 — Blessed is the one", sub: "Bible · Psalm of forgiveness", text: "Blessed is the one whose transgressions are forgiven, whose sins are covered. I will instruct you and teach you in the way you should go; I will counsel you with my loving eye on you." },
+  { title: "Isaiah 55 — Come, all who are thirsty", sub: "Bible · Prophet Isaiah", text: "Come, all you who are thirsty, come to the waters. Seek the Lord while he may be found; call on him while he is near. For my thoughts are not your thoughts, neither are your ways my ways. As the heavens are higher than the earth, so are my ways higher than your ways." },
+  { title: "Psalm 19 — The heavens declare", sub: "Bible · Psalm of creation", text: "The heavens declare the glory of God; the skies proclaim the work of his hands. Day after day they pour forth speech; night after night they reveal knowledge. May these words of my mouth and this meditation of my heart be pleasing in your sight, Lord." },
+  { title: "Nehemiah 8 — The joy of the Lord", sub: "Bible · Book of Nehemiah", text: "Do not grieve, for the joy of the Lord is your strength. Go and enjoy choice food and sweet drinks, and send some to those who have nothing prepared. This day is holy to our Lord." },
+  { title: "Micah 6 — What does the Lord require?", sub: "Bible · Prophet Micah", text: "He has shown you, O mortal, what is good. And what does the Lord require of you? To act justly and to love mercy and to walk humbly with your God." },
+  { title: "Psalm 136 — His love endures forever", sub: "Bible · Psalm of thanksgiving", text: "Give thanks to the Lord, for he is good. His love endures forever. Give thanks to the God of gods. His love endures forever. He remembered us in our low estate. His love endures forever." },
+  { title: "John 10 — I am the good shepherd", sub: "Bible · Words of Jesus", text: "I am the good shepherd. The good shepherd lays down his life for the sheep. I have come that they may have life, and have it to the full. My sheep listen to my voice; I know them, and they follow me." },
+  { title: "Psalm 147 — He heals the brokenhearted", sub: "Bible · Psalm of praise", text: "He heals the brokenhearted and binds up their wounds. He determines the number of the stars and calls them each by name. Great is our Lord and mighty in power; his understanding has no limit." },
+  { title: "Luke 1 — The Magnificat", sub: "Bible · Mary's song", text: "My soul glorifies the Lord and my spirit rejoices in God my Savior, for he has been mindful of the humble state of his servant. The Mighty One has done great things for me — holy is his name. His mercy extends to those who fear him, from generation to generation." },
+  { title: "Psalm 8 — How majestic is your name", sub: "Bible · Psalm of wonder", text: "Lord, our Lord, how majestic is your name in all the earth! When I consider your heavens, the work of your fingers, the moon and the stars, what is mankind that you are mindful of them? Yet you crowned them with glory and honor." },
+  { title: "1 Kings 19 — The still small voice", sub: "Bible · Elijah at Horeb", text: "After the earthquake came a fire, but the Lord was not in the fire. And after the fire came a still, small voice. When Elijah heard it, he pulled his cloak over his face and went out and stood at the mouth of the cave. And a voice said to him: What are you doing here, Elijah?" },
+  { title: "Psalm 4 — Rest in peace", sub: "Bible · Evening prayer", text: "In peace I will lie down and sleep, for you alone, Lord, make me dwell in safety. Know that the Lord has set apart his faithful servant for himself; the Lord hears when I call to him." },
+  { title: "Isaiah 61 — Beauty for ashes", sub: "Bible · Prophet Isaiah", text: "The Spirit of the Sovereign Lord is on me, because the Lord has anointed me to proclaim good news to the poor. He has sent me to bind up the brokenhearted, to proclaim freedom for the captives and release from darkness for the prisoners." },
+  { title: "Psalm 71 — From youth to old age", sub: "Bible · Psalm of lifelong trust", text: "For you have been my hope, Sovereign Lord, my confidence since my youth. From birth I have relied on you; you brought me forth from my mother's womb. I will praise you as long as I live, and as long as I live I will sing your praises." },
+  { title: "Hebrews 4 — God's rest", sub: "Bible · Letter to the Hebrews", text: "There remains, then, a Sabbath-rest for the people of God; for anyone who enters God's rest also rests from their works. Let us therefore make every effort to enter that rest. Let us then approach God's throne of grace with confidence." },
+  { title: "Psalm 100 — Shout for joy", sub: "Bible · Psalm of praise", text: "Shout for joy to the Lord, all the earth. Worship the Lord with gladness; come before him with joyful songs. Know that the Lord is God. It is he who made us, and we are his; we are his people, the sheep of his pasture." },
+  { title: "Genesis 1 — In the beginning", sub: "Bible · Creation narrative", text: "In the beginning God created the heavens and the earth. And God saw all that he had made, and it was very good. So God created mankind in his own image, in the image of God he created them." },
+  { title: "Dua for gratitude", sub: "Islamic prayer", text: "O Allah, help me to remember You, to give thanks to You, and to worship You in the best manner." },
+  { title: "Dua for morning", sub: "Islamic morning prayer", text: "O Allah, by Your leave we have reached the morning and by Your leave we reach the evening. By Your leave we live and die, and to You is our resurrection." },
+  { title: "Dua for guidance", sub: "Islamic prayer · Opening of the Quran", text: "Guide us to the straight path — the path of those upon whom You have bestowed favor, not of those who have evoked Your anger or of those who are astray." },
+  { title: "Dua for strength", sub: "Islamic prayer", text: "O Allah, I ask You for steadfastness in all my affairs and I ask You for the determination to do what is right. I ask You to make me thankful for Your blessings and to make me beautiful in my worship of You." },
+  { title: "Dua for protection", sub: "Islamic prayer", text: "In the name of Allah, with whose name nothing in the earth or heavens can cause harm, and He is the All-Hearing, the All-Knowing." },
+  { title: "Dua for trust in Allah", sub: "Islamic prayer", text: "Allah is sufficient for me. There is no deity except Him. I have placed my trust in Him, and He is the Lord of the Great Throne." },
+  { title: "Dua at times of worry", sub: "Islamic prayer", text: "O Allah, I hope for Your mercy. Do not leave me to myself even for the blink of an eye. Correct all of my affairs for me. There is none worthy of worship but You." },
+  { title: "Surah Al-Fatiha — The Opening", sub: "Quran · First chapter", text: "In the name of Allah, the Entirely Merciful, the Especially Merciful. All praise is due to Allah, Lord of the worlds. It is You we worship and You we ask for help. Guide us to the straight path." },
+  { title: "Metta — Loving-kindness meditation", sub: "Buddhist teaching · Traditional", text: "May I be happy. May I be peaceful. May I be free from suffering. May all beings be happy. May all beings be peaceful. May all beings be free from suffering. May all beings everywhere be filled with loving-kindness." },
+  { title: "The Four Immeasurables", sub: "Buddhist teaching", text: "May all beings have happiness and the causes of happiness. May all beings be free from suffering and the causes of suffering. May all beings never be separated from the happiness that knows no suffering. May all beings live in equanimity, free from attachment and aversion." },
+  { title: "A prayer before sleep", sub: "Universal · Evening reflection", text: "As this day ends, I release what I could not finish. I forgive what I could not fix. I trust that what was left undone is held by something larger than me. I am grateful for breath, for rest, for another chance in the morning." },
+  { title: "A prayer for courage", sub: "Universal wisdom", text: "Give me the courage to begin. Give me the patience to continue. Give me the grace to finish well. And when I fail — because I will — give me the humility to begin again." },
+  { title: "A prayer for presence", sub: "Universal · Contemplative", text: "Let me not miss this moment chasing the next. Let me not mourn the past while the present passes. Let me not fear the future so much that I forget to live now. This breath. This moment. This is where You are." },
+  { title: "A prayer for a heavy heart", sub: "Universal wisdom", text: "I don't have the right words today. I'm tired and I don't know what to ask for. So I'm just here, God. Quietly here. I trust that You can see what I cannot name. I trust that Your presence is enough." },
+  { title: "A morning prayer for clarity", sub: "Universal · Inspired by St. Augustine", text: "You have made us for Yourself, O Lord, and our heart is restless until it rests in You. Give me today a single eye — one purpose, one love, one direction. Let everything I do be an offering, everything I receive a gift." },
+  { title: "Serenity Prayer", sub: "Universal · Reinhold Niebuhr", text: "God, grant me the serenity to accept the things I cannot change, the courage to change the things I can, and the wisdom to know the difference. Living one day at a time, enjoying one moment at a time, trusting that You will make all things right." },
+  { title: "A prayer when life feels small", sub: "Universal wisdom", text: "Lord, I feel small today. The world feels large and I feel inadequate. Remind me that small things done with great love are never insignificant to You. You made the mustard seed. You count the sparrows. You see me." },
+  { title: "A prayer of gratitude", sub: "Universal · Thanksgiving", text: "Thank You for what I have and what I don't. For the answered prayers, and for the ones You answered differently than I asked. For the doors that closed, for the paths I didn't take. I trust Your editing of my life." },
+  { title: "A prayer for someone I'm struggling with", sub: "Universal wisdom", text: "Lord, soften my heart toward this person. Let me see them the way You see them — with their wounds, their fears, their story I don't fully know. Replace my judgment with curiosity. Replace my frustration with compassion." },
+  { title: "A prayer when doubt creeps in", sub: "Universal wisdom", text: "Lord, I believe. Help my unbelief. Even in the spaces where I'm not sure, I choose to lean toward You. Not because I have all the answers, but because You have been faithful before, and I have no reason to believe You've stopped." },
+  { title: "Celtic morning prayer", sub: "Celtic Christian tradition", text: "I arise today through God's strength to pilot me, God's might to uphold me, God's wisdom to guide me, God's eye to look before me, God's ear to hear me, God's word to speak for me, God's hand to guard me." },
+  { title: "Psalm 116 — Return to your rest", sub: "Bible · Psalm of deliverance", text: "Return to your rest, my soul, for the Lord has been good to you. For you, Lord, have delivered me from death, my eyes from tears, my feet from stumbling, that I may walk before the Lord in the land of the living." },
+  { title: "A prayer for your purpose", sub: "Universal wisdom", text: "Lord, I want to live a life that matters. Not famous — meaningful. Not loud — true. Show me where I'm needed. Show me what You've put in me that the world around me is waiting for. Then give me the courage to offer it." },
 ];
 
 const IDENTITY_TRUTHS = [
@@ -976,6 +1246,90 @@ const IDENTITY_TRUTHS = [
   { truth: "You are co-heirs with Christ. You inherit the same love, the same presence, the same future.", source: "Romans 8:17 — heirs of God and co-heirs with Christ" },
   { truth: "Your weakness is not disqualifying — it is where His strength shows most clearly.", source: "2 Corinthians 12:9 — my power is made perfect in weakness" },
   { truth: "You are never forgotten. Even the hairs on your head are numbered.", source: "Matthew 10:30 — even the hairs of your head are all numbered" },
+  { truth: "You are the light of the world. You were not made to be hidden.", source: "Matthew 5:14 — a city on a hill cannot be hidden" },
+  { truth: "You have been set apart and called with a holy calling — not because of your works, but by God's own purpose and grace.", source: "2 Timothy 1:9" },
+  { truth: "You are God's handiwork, created to do good works that were prepared for you in advance.", source: "Ephesians 2:10 — we are God's masterpiece" },
+  { truth: "You are worth so much more than you realize. You are precious in God's sight.", source: "Isaiah 43:4 — you are precious and honored in my sight" },
+  { truth: "You have been given a spirit of power, of love and of self-discipline — not a spirit of fear.", source: "2 Timothy 1:7" },
+  { truth: "You are complete in Him. Nothing is lacking.", source: "Colossians 2:10 — you have been given fullness in Christ" },
+  { truth: "You have access to the throne of grace. You can come boldly.", source: "Hebrews 4:16 — approach with confidence" },
+  { truth: "You are the dwelling place of the Holy Spirit. You are never spiritually empty.", source: "1 Corinthians 6:19 — your body is a temple" },
+  { truth: "You were bought at a price. Your life has immeasurable worth.", source: "1 Corinthians 6:20" },
+  { truth: "You are held in the palm of God's hand. No one can snatch you out.", source: "John 10:28 — no one can snatch them from my hand" },
+  { truth: "You are deeply known — and deeply loved anyway.", source: "Psalm 139:1 — you have searched me and known me" },
+  { truth: "You have been given everything you need for life and godliness.", source: "2 Peter 1:3 — His divine power has given us everything" },
+  { truth: "You are called to a life of freedom — not from discipline, but from shame.", source: "Galatians 5:1 — it is for freedom that Christ has set you free" },
+  { truth: "You are not condemned. There is no condemnation for those in Christ.", source: "Romans 8:1 — no condemnation for those in Christ Jesus" },
+  { truth: "You are being renewed day by day, even when the outside is wearing thin.", source: "2 Corinthians 4:16 — outwardly wasting away, inwardly renewed" },
+  { truth: "You are a child of the living God. That is your most fundamental identity.", source: "1 John 3:1 — see what love the Father has lavished on us" },
+  { truth: "You are never beyond redemption. The door is always open.", source: "Luke 15:20 — while he was still a long way off, his father ran" },
+  { truth: "You are stronger than you think. The same power that raised Christ from the dead lives in you.", source: "Romans 8:11 — the Spirit who raised Jesus lives in you" },
+  { truth: "Your story is not over. God is still writing it.", source: "Philippians 1:6 — he who began a good work will complete it" },
+  { truth: "You don't have to earn rest. You are invited into it.", source: "Matthew 11:28 — come to me, all who are weary" },
+  { truth: "You are not what you've done wrong. You are what grace has made right.", source: "Ephesians 2:8 — it is by grace you have been saved" },
+  { truth: "You are seen in your suffering. God does not look away from pain.", source: "Psalm 34:18 — the Lord is close to the brokenhearted" },
+  { truth: "You were made on purpose, for a purpose — before the foundations of the world.", source: "Ephesians 1:4 — chosen before the creation of the world" },
+  { truth: "Your tears are not wasted. Every one has been collected.", source: "Psalm 56:8 — you have stored my tears in your bottle" },
+  { truth: "You are loved with an everlasting love — a love that does not depend on your performance.", source: "Jeremiah 31:3 — I have loved you with an everlasting love" },
+  { truth: "You are made in the image of God. There is inherent dignity in your existence.", source: "Genesis 1:27 — created in the image of God" },
+  { truth: "You are more than a conqueror — not because of your own strength, but because of His.", source: "Romans 8:37 — we are more than conquerors through him" },
+  { truth: "You are invited into a relationship, not a performance. God wants you, not just your obedience.", source: "James 4:8 — come near to God and he will come near to you" },
+  { truth: "You are clothed in strength and dignity. You can laugh at the days to come.", source: "Proverbs 31:25 — she is clothed with strength and dignity" },
+  { truth: "You are never praying alone. The Spirit intercedes for you with groans beyond words.", source: "Romans 8:26 — the Spirit intercedes for us" },
+  { truth: "You are a living letter, written by God, known and read by everyone around you.", source: "2 Corinthians 3:3 — you are a letter from Christ" },
+  { truth: "You don't have to figure it all out. You are invited to trust a wisdom greater than your own.", source: "Proverbs 3:5 — trust in the Lord with all your heart" },
+  { truth: "You are grafted into something ancient and unshakeable. You belong to a people stretching back through all of time.", source: "Romans 11:17 — you have been grafted in" },
+  { truth: "You have been given peace that the world cannot give and cannot take away.", source: "John 14:27 — my peace I give to you" },
+  { truth: "You are rooted in love so wide, so long, so high, so deep that it surpasses understanding.", source: "Ephesians 3:17–18 — rooted and established in love" },
+  { truth: "You are a new self, created to be like God in true righteousness and holiness.", source: "Ephesians 4:24" },
+  { truth: "Your name is written in heaven. That is not contingent on anything you do today.", source: "Luke 10:20 — rejoice that your names are written in heaven" },
+  { truth: "You have been given access to inexhaustible riches — not material, but eternal.", source: "Ephesians 3:8 — the unsearchable riches of Christ" },
+  { truth: "You are not a burden. You are the reason the shepherd left the ninety-nine.", source: "Matthew 18:12 — he goes to look for the one lost sheep" },
+  { truth: "Your questions and doubts don't disqualify you. Thomas doubted and Jesus came to him anyway.", source: "John 20:27 — reach out your hand and put it in my side" },
+  { truth: "You are being sanctified — which means God isn't done with you yet, and that is good news.", source: "1 Thessalonians 5:23 — may God himself sanctify you" },
+  { truth: "You are held by an anchor that reaches beyond the visible world, secure and firm.", source: "Hebrews 6:19 — an anchor for the soul" },
+  { truth: "You are a jar of clay holding extraordinary treasure — the treasure doesn't diminish because of the jar.", source: "2 Corinthians 4:7 — we have this treasure in jars of clay" },
+  { truth: "You are called friend, not servant. That is the intimacy God offers you.", source: "John 15:15 — I no longer call you servants, but friends" },
+  { truth: "You are God's beloved — the one He delights in, sings over, quiets with His love.", source: "Zephaniah 3:17 — he rejoices over you with singing" },
+  { truth: "You are not alone in your suffering. Jesus, too, wept. God is not distant from grief.", source: "John 11:35 — Jesus wept" },
+  { truth: "You are a recipient of steadfast love that never ceases — mercy new every single morning.", source: "Lamentations 3:22–23 — his mercies are new every morning" },
+  { truth: "You don't need to be extraordinary to be used by God. He chose the foolish things to shame the wise.", source: "1 Corinthians 1:27 — God chose the weak things of the world" },
+  { truth: "You have a future and a hope. Not a vague optimism — a promise.", source: "Jeremiah 29:11 — plans to give you hope and a future" },
+  { truth: "You are sealed with the Holy Spirit — a guarantee of what is coming.", source: "Ephesians 1:13 — marked with a seal, the promised Holy Spirit" },
+  { truth: "You are reconciled to God. The separation is over. The door is open.", source: "2 Corinthians 5:18 — God reconciled us to himself" },
+  { truth: "You are the sheep of His pasture — known by name, tenderly cared for.", source: "Psalm 100:3 — we are his people, the sheep of his pasture" },
+  { truth: "You are not defined by your worst day. God defines you by His best gift.", source: "Romans 6:23 — the gift of God is eternal life" },
+  { truth: "You are the apple of His eye — a phrase of tenderness, not just protection.", source: "Psalm 17:8 — keep me as the apple of your eye" },
+  { truth: "You carry within you the capacity for joy that no circumstance can fully extinguish.", source: "John 16:22 — no one will take away your joy" },
+  { truth: "You are being conformed to the image of Christ — slowly, faithfully, without rushing.", source: "Romans 8:29 — conformed to the image of his Son" },
+  { truth: "You are chosen. Not randomly. Not reluctantly. Chosen.", source: "1 Peter 2:9 — you are a chosen people, a royal priesthood" },
+  { truth: "You are royal. Not in pride, but in lineage — adopted into the family of the King.", source: "1 Peter 2:9 — a royal priesthood, a holy nation" },
+  { truth: "You are seen in the wilderness. Hagar named God El Roi — the God who sees — and He sees you too.", source: "Genesis 16:13 — you are the God who sees me" },
+  { truth: "You are not too far gone. The same grace that found Paul on the road to Damascus can find you here.", source: "Acts 9 — the story of sudden, total transformation" },
+  { truth: "You are a temple — not made by human hands, but by the living God who chose to dwell within you.", source: "1 Corinthians 3:16 — you are God's temple" },
+  { truth: "You have been given a name that will never be erased from the Book of Life.", source: "Revelation 3:5 — I will never blot out the name" },
+  { truth: "You are surrounded by a great cloud of witnesses — you are not the first to walk this road.", source: "Hebrews 12:1 — surrounded by such a great cloud of witnesses" },
+  { truth: "You are known and loved in your complexity — not a simplified version of yourself, but all of you.", source: "Psalm 139:2 — you know when I sit and when I rise" },
+  { truth: "You carry a light that darkness cannot overcome. That light was placed in you.", source: "John 1:5 — the light shines in the darkness, and the darkness has not overcome it" },
+  { truth: "You are called to peace — not just peace of mind, but a deep relational peace with God.", source: "Colossians 3:15 — let the peace of Christ rule in your hearts" },
+  { truth: "You are not an accident of the universe. You were spoken into being by a God who knew your name.", source: "Isaiah 43:1 — I have summoned you by name; you are mine" },
+  { truth: "You have not been abandoned. What feels like silence is not absence.", source: "Isaiah 49:15 — I will not forget you" },
+  { truth: "You are a branch on the true vine. Life flows to you from something more ancient than your roots.", source: "John 15:5 — I am the vine; you are the branches" },
+  { truth: "You are being held even when you can't feel it. The everlasting arms are beneath you.", source: "Deuteronomy 33:27 — underneath are the everlasting arms" },
+  { truth: "You are free — not from hardship, but from the weight of guilt, shame, and separation.", source: "Galatians 5:1 — it is for freedom that Christ has set us free" },
+  { truth: "You are welcome at the table. There is a seat prepared for you.", source: "Psalm 23:5 — you prepare a table before me in the presence of my enemies" },
+  { truth: "You are loved not because you are lovable on your best days, but because love is who God is.", source: "1 John 4:8 — God is love" },
+  { truth: "You carry eternity in your heart. You were made for more than what this world offers.", source: "Ecclesiastes 3:11 — he has set eternity in the human heart" },
+  { truth: "You are not the sum of your failures. You are the sum of what mercy has made of them.", source: "Isaiah 61:3 — a crown of beauty instead of ashes" },
+  { truth: "You are upheld by God's righteous right hand — even on days when you cannot stand on your own.", source: "Isaiah 41:10 — I will uphold you with my righteous right hand" },
+  { truth: "You are in process. Becoming is not failing. It is faithfulness.", source: "Philippians 3:12 — I press on toward the goal" },
+  { truth: "You have access to peace that surpasses understanding — a guard for your heart and mind.", source: "Philippians 4:7 — the peace of God will guard your hearts" },
+  { truth: "You belong to God. Not as a possession, but as a beloved.", source: "Song of Solomon 2:16 — my beloved is mine and I am his" },
+  { truth: "You are sustained every morning by mercies you did not earn and cannot exhaust.", source: "Lamentations 3:23 — great is your faithfulness" },
+  { truth: "You are being shaped by a Potter who sees the final form even when you're still on the wheel.", source: "Isaiah 64:8 — we are the clay, you are the potter" },
+  { truth: "You are a citizen of a Kingdom that cannot be shaken — even when everything around you is.", source: "Hebrews 12:28 — a kingdom that cannot be shaken" },
+  { truth: "You were made for love — to receive it completely, and to give it freely.", source: "Matthew 22:37–39 — love God, love your neighbor" },
+  { truth: "You are never so far in the dark that His light cannot reach you.", source: "Psalm 139:12 — even the darkness is not dark to you" },
 ];
 
 const PRACTICES = [
@@ -1082,6 +1436,13 @@ function updateClock() {
   document.getElementById("clock").textContent = `${h}:${String(m).padStart(2,"0")} ${ampm}`;
   document.getElementById("status-day").textContent = days[d.getDay()];
 }
+
+const MOTIVATING_WORDS = [
+  "beautiful","purposeful","courageous","peaceful","grateful","abundant",
+  "faithful","joyful","present","intentional","blessed","radiant",
+  "hopeful","grounded","luminous","brave","still","worthy",
+  "open","generous","alive","tender","strong","unhurried","whole"
+];
 
 function setDateInfo() {
   const d = new Date();
@@ -1195,13 +1556,13 @@ function restoreGrat() {
       container.appendChild(label);
       const el = document.createElement("div");
       el.className = "grat-entry past-entry";
-      el.innerHTML = `<div style="font-size:13px;color:var(--ink);line-height:1.6;">${pastData.g1.replace(/\n/g,'<br>')}</div>`;
+      el.innerHTML = `<div style="font-size: 16px;color:var(--ink);line-height:1.6;">${pastData.g1.replace(/\n/g,'<br>')}</div>`;
       container.appendChild(el);
     }
   }
   if (!hasAny) {
     const empty = document.createElement("div");
-    empty.style.cssText = "padding: 8px 20px 16px; font-size:12px; color: var(--ink-light); font-style:italic;";
+    empty.style.cssText = "padding: 8px 20px 16px; font-size: 14px; color: var(--ink-light); font-style:italic;";
     empty.textContent = "Your entries will appear here as you build the habit.";
     container.appendChild(empty);
   }
@@ -1333,8 +1694,6 @@ function toggleDropdown(trigger) {
 
 function init() {
   setDateInfo();
-  updateClock();
-  setInterval(updateClock, 30000);
   loadDailyContent();
   restorePrayer();
   restoreReminder();
